@@ -251,6 +251,31 @@ main { max-width: 1240px; margin: 0 auto; padding: 0 16px; }
 }
 @media (max-width: 340px) { .brand-name { display: none; } }
 
+/* ---------- Зима: снег и гирлянда ---------- */
+.snow { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 40; }
+.garland-host { position: relative; display: inline-block; }
+.hero h1:has(.garland-host) { margin-top: .5em; }
+.hat-letter { position: relative; display: inline-block; }
+svg.santa-hat {
+  position: absolute; z-index: 3; pointer-events: none;
+  width: 1em; height: .8em; top: -.52em; right: -.12em;
+  transform: rotate(16deg); transform-origin: 30% 90%;
+  filter: drop-shadow(0 2px 3px rgba(0,0,0,.5));
+}
+svg.garland { position: absolute; width: auto; height: auto; overflow: visible; pointer-events: none; }
+.garland-wire { fill: none; stroke: #4a4842; }
+.garland-cap { fill: #6b6860; }
+.garland-bulb {
+  fill: var(--c);
+  filter: drop-shadow(0 0 2px var(--c)) drop-shadow(0 0 5px var(--c));
+  animation: twinkle 1.8s ease-in-out infinite alternate;
+}
+@keyframes twinkle {
+  0%   { opacity: 1; }
+  60%  { opacity: .95; }
+  100% { opacity: .25; filter: none; }
+}
+
 @media (prefers-reduced-motion: reduce) {
   * { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
 }
