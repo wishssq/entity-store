@@ -1,0 +1,65 @@
+# Каждые 15 минут забирает новые посты из Telegram-канала,
+# обновляет data/products.json + images/ и публикует сайт на GitHub Pages.
+name: Обновление каталога из Telegram
+
+on:
+  schedule:
+    - cron: '*/15 * * * *'   # GitHub может запускать с задержкой 5–20 минут — это нормально
+  workflow_dispatch:          # кнопка «Run workflow» — обновить прямо сейчас
+  push:
+    branches: [main]          # любая твоя правка в репозитории тоже публикует сайт
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: update-and-deploy
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    outputs:
+      changed: ${{ steps.commit.outputs.changed }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Забрать посты из канала
+        run: node scraper/scrape.mjs
+
+      - name: Сохранить изменения в репозиторий
+        id: commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A data images
+          if git diff --cached --quiet; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            git commit -m "Каталог: обновление из Telegram"
+            git push
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Подготовить сайт
+        if: steps.commit.outputs.changed == 'true' || github.event_name != 'schedule'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+
+  deploy:
+    needs: update
+    if: needs.update.outputs.changed == 'true' || github.event_name != 'schedule'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

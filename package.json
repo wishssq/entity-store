@@ -1,0 +1,14 @@
+{
+  "name": "entity-store",
+  "private": true,
+  "type": "module",
+  "description": "Интернет-магазин, который сам подтягивает товары из Telegram-канала",
+  "scripts": {
+    "scrape": "node scraper/scrape.mjs",
+    "import-export": "node scraper/import-export.mjs",
+    "serve": "npx --yes serve -l 8080 ."
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

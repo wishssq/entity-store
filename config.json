@@ -1,0 +1,11 @@
+{
+  "storeName": "Entity Store",
+  "tagline": "E.S. 2026",
+  "channel": "entitystore",
+  "manager": "Entity_storee",
+  "reviewsUrl": "https://t.me/+mwaGmA_zJCszZGJi",
+  "olxUrl": "https://www.olx.ua/list/user/1jkdQr/",
+  "currency": "грн",
+  "orderMessage": "Привет! Хочу купить «{title}»{size} за {price} грн.{link}",
+  "hideSold": false
+}

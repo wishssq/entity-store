@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Entity Store — архивный стритвир</title>
+  <meta name="description" content="Entity Store — архивный стритвир. Каталог в наличии, заказ в Telegram, доставка наложенным платежом и OLX.">
+  <meta name="theme-color" content="#0a0a0a">
+  <meta property="og:title" content="Entity Store">
+  <meta property="og:description" content="Архивный стритвир. Заказ в Telegram.">
+  <meta property="og:image" content="assets/logo.png">
+  <link rel="icon" type="image/png" sizes="64x64" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/icon-192.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="header">
+    <a class="brand" href="#top" aria-label="Entity Store — наверх">
+      <img src="assets/logo.png" alt="" width="40" height="40">
+      <span class="brand-name">Entity Store</span>
+    </a>
+    <nav class="header-actions">
+      <a class="btn btn-ghost" data-link="channel" target="_blank" rel="noopener" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.5 4.2 2.9 11.4c-1.3.5-1.2 1.3-.2 1.6l4.7 1.5 1.8 5.6c.2.6.4.8.9.8.4 0 .6-.2.9-.4l2.3-2.2 4.8 3.5c.9.5 1.5.2 1.7-.8l3.1-14.6c.3-1.3-.5-1.9-1.4-1.6ZM9 14.2l9.4-5.9c.4-.3.8-.1.5.2l-8 7.3-.3 3.3L9 14.2Z"/></svg>
+        <span>Канал</span>
+      </a>
+      <a class="btn" data-link="reviews" target="_blank" rel="noopener">
+        <span class="hide-xs">Чат /&nbsp;</span>Отзывы
+      </a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <p class="eyebrow" data-text="tagline">E.S. 2026</p>
+      <h1>Entity Store</h1>
+      <p class="lead">Архивный стритвир. Каталог обновляется сам — прямо из нашего Telegram-канала.</p>
+      <p class="stats" id="stats"></p>
+    </section>
+
+    <section class="controls" aria-label="Фильтры">
+      <label class="search">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.5 3a7.5 7.5 0 0 1 5.9 12.1l4.2 4.2-1.4 1.4-4.2-4.2A7.5 7.5 0 1 1 10.5 3Zm0 2a5.5 5.5 0 1 0 0 11 5.5 5.5 0 0 0 0-11Z"/></svg>
+        <input type="search" id="search" placeholder="Поиск: худи, chrome hearts…" autocomplete="off" aria-label="Поиск по названию">
+      </label>
+      <div class="row">
+        <div class="seg" id="status-filter" role="tablist" aria-label="Наличие">
+          <button type="button" data-status="all" class="active">Все</button>
+          <button type="button" data-status="instock">В наличии</button>
+          <button type="button" data-status="sold">Продано</button>
+        </div>
+        <select id="sort" aria-label="Сортировка">
+          <option value="new">Новые</option>
+          <option value="cheap">Дешевле</option>
+          <option value="expensive">Дороже</option>
+        </select>
+      </div>
+      <div class="chips" id="cat-filter" aria-label="Категории"></div>
+    </section>
+
+    <section class="grid" id="grid" aria-live="polite"></section>
+    <p class="empty" id="empty" hidden>Ничего не нашлось. Попробуй другой запрос или <a data-link="manager" target="_blank" rel="noopener">спроси у нас в Telegram</a>.</p>
+  </main>
+
+  <footer class="footer">
+    <img src="assets/logo.png" alt="" width="64" height="64">
+    <nav class="footer-links">
+      <a data-link="channel" target="_blank" rel="noopener" hidden>Telegram-канал</a>
+      <a data-link="reviews" target="_blank" rel="noopener">Чат / Отзывы</a>
+      <a data-link="manager" target="_blank" rel="noopener">Написать менеджеру</a>
+      <a data-link="olx" target="_blank" rel="noopener" hidden>Мы на OLX</a>
+    </nav>
+    <p class="footer-note">Доставка: наложенный платёж · OLX доставка</p>
+    <p class="footer-note muted" id="updated"></p>
+  </footer>
+
+  <dialog class="modal" id="modal" aria-label="Товар">
+    <button class="modal-close" type="button" aria-label="Закрыть">×</button>
+    <div class="modal-inner" id="modal-inner"></div>
+  </dialog>
+
+  <script type="module" src="assets/app.js"></script>
+</body>
+</html>
