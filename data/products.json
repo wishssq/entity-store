@@ -1,17 +1,228 @@
 {
-  "updatedAt": "2026-12-15T17:24:52.131Z",
+  "updatedAt": "2026-12-15T17:47:12.378Z",
   "channel": "entitystore",
   "products": [
-    { "id": 43, "url": "https://t.me/entitystore/43", "date": "2026-12-06T09:11:10+02:00", "title": "Сумка Goyard", "price": 1050, "sizes": [], "color": "черный", "condition": "", "description": "", "status": "available", "category": "Аксессуары", "tags": [], "images": ["images/43-0.jpg", "images/43-1.jpg"] },
-    { "id": 40, "url": "https://t.me/entitystore/40", "date": "2026-12-01T09:53:59+02:00", "title": "Лот #40", "price": 950, "sizes": ["S", "M"], "color": "черный", "condition": "", "description": "", "status": "sold", "category": "Другое", "tags": [], "images": ["images/40-0.jpg", "images/40-1.jpg"] },
-    { "id": 38, "url": "https://t.me/entitystore/38", "date": "2026-10-29T14:45:37+02:00", "title": "Худи — chateau marmont gucci", "price": 900, "sizes": ["S", "L", "M"], "color": "черный", "condition": "", "description": "", "status": "available", "category": "Худи и кофты", "tags": [], "images": ["images/38-0.jpg"] },
-    { "id": 37, "url": "https://t.me/entitystore/37", "date": "2026-10-29T14:38:35+02:00", "title": "Сумка chrome Hearts", "price": 1150, "sizes": [], "color": "черный", "condition": "", "description": "", "status": "sold", "category": "Аксессуары", "tags": [], "images": ["images/37-0.jpg"] },
-    { "id": 35, "url": "https://t.me/entitystore/35", "date": "2026-10-29T12:17:13+02:00", "title": "Зипка chrome Hearts", "price": 1050, "sizes": ["S", "M"], "color": "черный", "condition": "", "description": "", "status": "available", "category": "Худи и кофты", "tags": [], "images": ["images/35-0.jpg", "images/35-1.jpg"] },
-    { "id": 27, "url": "https://t.me/entitystore/27", "date": "2026-09-16T09:46:58+02:00", "title": "Футболка — Undercover Silence", "price": 650, "sizes": ["L"], "color": "", "condition": "", "description": "", "status": "available", "category": "Футболки и лонгсливы", "tags": [], "images": ["images/27-0.jpg", "images/27-1.jpg"] },
-    { "id": 24, "url": "https://t.me/entitystore/24", "date": "2026-09-14T16:26:30+02:00", "title": "Худи — supreme x mm6", "price": 1900, "sizes": [], "color": "белый", "condition": "", "description": "", "status": "sold", "category": "Худи и кофты", "tags": [], "images": ["images/24-0.jpg", "images/24-1.jpg", "images/24-2.jpg"] },
-    { "id": 20, "url": "https://t.me/entitystore/20", "date": "2026-09-14T16:24:46+02:00", "title": "Худи — supreme x mm6", "price": 1800, "sizes": [], "color": "черный", "condition": "", "description": "", "status": "sold", "category": "Худи и кофты", "tags": [], "images": ["images/20-0.jpg", "images/20-1.jpg", "images/20-2.jpg", "images/20-3.jpg"] },
-    { "id": 17, "url": "https://t.me/entitystore/17", "date": "2026-09-14T16:16:15+02:00", "title": "Лонгслив — Hysteric Glamour", "price": 550, "sizes": ["S", "L", "M"], "color": "", "condition": "", "description": "", "status": "sold", "category": "Футболки и лонгсливы", "tags": [], "images": ["images/17-0.jpg", "images/17-1.jpg", "images/17-2.jpg"] },
-    { "id": 16, "url": "https://t.me/entitystore/16", "date": "2026-09-04T09:26:33+02:00", "title": "Лонгслив Hysteric Glamour", "price": 450, "sizes": ["S", "L", "M"], "color": "", "condition": "", "description": "", "status": "sold", "category": "Футболки и лонгсливы", "tags": [], "images": ["images/16-0.jpg"] },
-    { "id": 15, "url": "https://t.me/entitystore/15", "date": "2026-09-02T23:41:49+02:00", "title": "I like худи", "price": 800, "sizes": ["S", "M", "L"], "color": "", "condition": "", "description": "", "status": "sold", "category": "Худи и кофты", "tags": [], "images": ["images/15-0.jpg"] }
+    {
+      "id": 43,
+      "url": "https://t.me/entitystore/43",
+      "date": "2026-12-06T07:11:10+00:00",
+      "title": "Сумка Goyard",
+      "price": 1050,
+      "sizes": [],
+      "color": "черный",
+      "condition": "",
+      "description": "",
+      "status": "available",
+      "category": "Аксессуары",
+      "tags": [],
+      "images": [
+        "images/43-0.jpg",
+        "images/43-1.jpg"
+      ]
+    },
+    {
+      "id": 40,
+      "url": "https://t.me/entitystore/40",
+      "date": "2026-12-01T07:53:59+00:00",
+      "title": "Лот #40",
+      "price": 950,
+      "sizes": [
+        "S",
+        "M"
+      ],
+      "color": "черный",
+      "condition": "",
+      "description": "",
+      "status": "sold",
+      "category": "Другое",
+      "tags": [],
+      "images": [
+        "images/40-0.jpg",
+        "images/40-1.jpg"
+      ]
+    },
+    {
+      "id": 38,
+      "url": "https://t.me/entitystore/38",
+      "date": "2026-10-29T12:45:37+00:00",
+      "title": "Худи — chateau marmont gucci",
+      "price": 900,
+      "sizes": [
+        "S",
+        "L",
+        "M"
+      ],
+      "color": "черный",
+      "condition": "",
+      "description": "",
+      "status": "available",
+      "category": "Худи и кофты",
+      "tags": [],
+      "images": [
+        "images/38-0.jpg"
+      ]
+    },
+    {
+      "id": 37,
+      "url": "https://t.me/entitystore/37",
+      "date": "2026-10-29T12:38:35+00:00",
+      "title": "Сумка chrome Hearts",
+      "price": 1150,
+      "sizes": [],
+      "color": "черный",
+      "condition": "",
+      "description": "",
+      "status": "sold",
+      "category": "Аксессуары",
+      "tags": [],
+      "images": [
+        "images/37-0.jpg"
+      ]
+    },
+    {
+      "id": 35,
+      "url": "https://t.me/entitystore/35",
+      "date": "2026-10-29T10:17:13+00:00",
+      "title": "Зипка chrome Hearts",
+      "price": 1050,
+      "sizes": [
+        "S",
+        "M"
+      ],
+      "color": "черный",
+      "condition": "",
+      "description": "",
+      "status": "available",
+      "category": "Худи и кофты",
+      "tags": [],
+      "images": [
+        "images/35-0.jpg",
+        "images/35-1.jpg"
+      ]
+    },
+    {
+      "id": 27,
+      "url": "https://t.me/entitystore/27",
+      "date": "2026-09-16T06:46:58+00:00",
+      "title": "Футболка — Undercover Silence",
+      "price": 650,
+      "sizes": [
+        "L"
+      ],
+      "color": "",
+      "condition": "",
+      "description": "",
+      "status": "available",
+      "category": "Футболки и лонгсливы",
+      "tags": [],
+      "images": [
+        "images/27-0.jpg",
+        "images/27-1.jpg"
+      ]
+    },
+    {
+      "id": 24,
+      "url": "https://t.me/entitystore/24",
+      "date": "2026-09-14T13:26:30+00:00",
+      "title": "Худи — supreme x mm6",
+      "price": 1900,
+      "sizes": [],
+      "color": "белый",
+      "condition": "",
+      "description": "",
+      "status": "sold",
+      "category": "Худи и кофты",
+      "tags": [],
+      "images": [
+        "images/24-0.jpg",
+        "images/24-1.jpg",
+        "images/24-2.jpg"
+      ]
+    },
+    {
+      "id": 20,
+      "url": "https://t.me/entitystore/20",
+      "date": "2026-09-14T13:24:47+00:00",
+      "title": "Худи — supreme x mm6",
+      "price": 1800,
+      "sizes": [],
+      "color": "черный",
+      "condition": "",
+      "description": "",
+      "status": "sold",
+      "category": "Худи и кофты",
+      "tags": [],
+      "images": [
+        "images/20-0.jpg",
+        "images/20-1.jpg",
+        "images/20-2.jpg",
+        "images/20-3.jpg"
+      ]
+    },
+    {
+      "id": 17,
+      "url": "https://t.me/entitystore/17",
+      "date": "2026-09-14T13:16:15+00:00",
+      "title": "Лонгслив — Hysteric Glamour",
+      "price": 550,
+      "sizes": [
+        "S",
+        "L",
+        "M"
+      ],
+      "color": "",
+      "condition": "",
+      "description": "",
+      "status": "sold",
+      "category": "Футболки и лонгсливы",
+      "tags": [],
+      "images": [
+        "images/17-0.jpg",
+        "images/17-1.jpg",
+        "images/17-2.jpg"
+      ]
+    },
+    {
+      "id": 16,
+      "url": "https://t.me/entitystore/16",
+      "date": "2026-09-04T06:26:33+00:00",
+      "title": "Лонгслив Hysteric Glamour",
+      "price": 450,
+      "sizes": [
+        "S",
+        "L",
+        "M"
+      ],
+      "color": "",
+      "condition": "",
+      "description": "",
+      "status": "sold",
+      "category": "Футболки и лонгсливы",
+      "tags": [],
+      "images": [
+        "images/16-0.jpg"
+      ]
+    },
+    {
+      "id": 15,
+      "url": "https://t.me/entitystore/15",
+      "date": "2026-09-02T20:41:49+00:00",
+      "title": "I like худи",
+      "price": 800,
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "condition": "",
+      "description": "",
+      "status": "sold",
+      "category": "Худи и кофты",
+      "tags": [],
+      "images": [
+        "images/15-0.jpg"
+      ]
+    }
   ]
 }
