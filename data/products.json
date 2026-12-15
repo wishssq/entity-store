@@ -1,7 +1,24 @@
 {
-  "updatedAt": "2026-12-15T17:47:12.378Z",
+  "updatedAt": "2026-12-15T18:10:56.402Z",
   "channel": "entitystore",
   "products": [
+    {
+      "id": 45,
+      "url": "https://t.me/entitystore/45",
+      "date": "2026-12-15T18:09:12+00:00",
+      "title": "Шарф burberru-бежевый",
+      "price": 450,
+      "sizes": [],
+      "color": "",
+      "condition": "",
+      "description": "",
+      "status": "available",
+      "category": "Аксессуары",
+      "tags": [],
+      "images": [
+        "images/45-0.jpg"
+      ]
+    },
     {
       "id": 43,
       "url": "https://t.me/entitystore/43",
