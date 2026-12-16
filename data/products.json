@@ -1,22 +1,62 @@
 {
-  "updatedAt": "2026-12-15T22:08:48.644Z",
+  "updatedAt": "2026-12-16T13:32:09.436Z",
   "channel": "entitystore",
   "products": [
     {
-      "id": 45,
-      "url": "https://t.me/entitystore/45",
-      "date": "2026-12-15T18:09:12+00:00",
-      "title": "Шарф — burberry бежевый",
+      "id": 56,
+      "url": "https://t.me/entitystore/56",
+      "date": "2026-12-16T13:13:14+00:00",
+      "title": "Шарф — burberry",
       "price": 450,
       "sizes": [],
-      "color": "",
+      "color": "черный, бежевый",
       "condition": "",
       "description": "",
       "status": "available",
       "category": "Аксессуары",
       "tags": [],
       "images": [
-        "images/45-0.jpg"
+        "images/56-0.jpg",
+        "images/56-1.jpg"
+      ]
+    },
+    {
+      "id": 51,
+      "url": "https://t.me/entitystore/51",
+      "date": "2026-12-16T12:53:46+00:00",
+      "title": "Шапки supreme",
+      "price": 350,
+      "sizes": [],
+      "color": "хаки,черный,белый",
+      "condition": "",
+      "description": "",
+      "status": "available",
+      "category": "Аксессуары",
+      "tags": [],
+      "images": [
+        "images/51-0.jpg",
+        "images/51-1.jpg"
+      ]
+    },
+    {
+      "id": 49,
+      "url": "https://t.me/entitystore/49",
+      "date": "2026-12-16T12:50:04+00:00",
+      "title": "Пуховик burberry-черный",
+      "price": 3000,
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "color": "",
+      "condition": "",
+      "description": "",
+      "status": "available",
+      "category": "Верхняя одежда",
+      "tags": [],
+      "images": [
+        "images/49-0.jpg",
+        "images/49-1.jpg"
       ]
     },
     {
